@@ -1,0 +1,4 @@
+interface:
+  display_name: "AWS Networking Migration"
+  short_description: "Design and validate network architecture for VMware-to-AWS migration"
+  default_prompt: "Use $aws-networking-migration to plan VPC and network architecture for migrating VMware workloads."
